@@ -85,6 +85,7 @@ img { max-width: 100%; display: block; }
 }
 
 .nav__brand { display: flex; align-items: center; gap: var(--s-2); }
+.brand__logo { display: block; width: 30px; height: 30px; border-radius: 7px; }
 .brand__mark { color: var(--primary); font-size: 0.9rem; line-height: 1; }
 .brand__name { font-weight: 700; font-size: 0.95rem; letter-spacing: -0.01em; }
 
@@ -510,6 +511,7 @@ section { width: 100%; }
   font-size: 0.62rem;
   white-space: nowrap;
 }
+.product__status--pending { color: var(--warning); border-color: var(--warning); }
 
 .product__desc { color: var(--muted); font-size: 0.96rem; flex: 1; margin-bottom: var(--s-4); }
 .product__link { color: var(--primary); }
