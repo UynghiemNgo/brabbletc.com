@@ -1,0 +1,9 @@
+# Reference repos cloned for tooling — not part of the site
+/typeui/
+/rtk/
+/caveman/
+/andrej-karpathy-skills/
+
+# OS / editor
+.DS_Store
+.gstack/
