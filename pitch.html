@@ -468,9 +468,78 @@
       </div>
     </section>
 
-    <!-- 8 · TEAM -->
+    <!-- 8 · THE MACHINE -->
     <section class="slide">
-      <span class="kicker">07 — Team</span>
+      <span class="kicker">07 — How it scales</span>
+      <h2>A Telegram bot, agentic Claude, and one human who owns the outcome.</h2>
+      <p class="prose">
+        Customers reach us where they already are &mdash; Telegram, not a support portal
+        nobody logs into. Behind it runs an <strong>agentic Claude system</strong>: it triages
+        every message, answers from the product's own data, drafts what it can't answer, and
+        pulls in the human the moment judgment is needed.
+      </p>
+      <p class="prose">
+        The same agents run the front of the funnel &mdash; campaign drafting, follow-ups,
+        partner onboarding sequences. <strong>The channel programme runs on agents, not
+        headcount</strong>, which is how a four-person team services a partner network.
+      </p>
+      <p class="prose">
+        The difference from a chatbot is the escalation path. Ours never dead-ends in
+        &ldquo;contact support&rdquo; &mdash; it <em>is</em> connected to support. AI takes
+        the first mile at any hour; a real person owns the answer.
+      </p>
+
+      <div class="model model--3">
+        <div class="model__col" style="border-color:#1D4ED8">
+          <h3>Marketing agents</h3>
+          <p>Outbound drafting, follow-up, partner onboarding sequences &mdash; run and measured by agents.</p>
+        </div>
+        <div class="model__col" style="border-color:#16A34A">
+          <h3>Support agents</h3>
+          <p>Instant triage and first response in Telegram, grounded in the customer's own workspace data.</p>
+        </div>
+        <div class="model__col" style="border-color:#D97706">
+          <h3>Human escalation</h3>
+          <p>Anything needing judgment reaches a person, and every conversation feeds the overnight build loop.</p>
+        </div>
+      </div>
+
+      <figure class="figure">
+        <svg viewBox="0 0 900 200" role="img" aria-label="Flow: customer messages Telegram, agentic Claude triages and answers, escalates to a human when judgment is needed, and every conversation feeds the overnight build">
+          <rect class="dia-node" x="10" y="40" width="200" height="70" rx="10"/>
+          <text class="dia-label" x="30" y="67">Customer</text>
+          <text class="dia-name" x="30" y="92">Telegram</text>
+
+          <rect class="dia-node" style="stroke:#1D4ED8;fill:#EFF4FF" x="270" y="40" width="220" height="70" rx="10"/>
+          <text class="dia-label" style="fill:#1D4ED8" x="292" y="67">Agentic layer</text>
+          <text class="dia-name" x="292" y="92">Claude agents</text>
+
+          <rect class="dia-node" style="stroke:#D97706;fill:#FFF7ED" x="550" y="40" width="200" height="70" rx="10"/>
+          <text class="dia-label" style="fill:#B45309" x="572" y="67">Judgment</text>
+          <text class="dia-name" x="572" y="92">Human owner</text>
+
+          <path class="dia-arrow" d="M212 75 H262" marker-end="url(#ar3)"/>
+          <path class="dia-arrow" d="M492 75 H542" marker-end="url(#ar3)"/>
+
+          <path class="dia-dash" d="M650 112 V155 H380 V112" marker-end="url(#ar-m3)"/>
+          <text class="dia-label" x="415" y="149">Feeds the overnight build</text>
+
+          <defs>
+            <marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0 0 L10 5 L0 10 z" fill="#111827"/>
+            </marker>
+            <marker id="ar-m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0 0 L10 5 L0 10 z" fill="#6B7280"/>
+            </marker>
+          </defs>
+        </svg>
+        <figcaption class="figure__cap">Agents take the first mile. A person owns the answer.</figcaption>
+      </figure>
+    </section>
+
+    <!-- 9 · TEAM -->
+    <section class="slide">
+      <span class="kicker">08 — Team</span>
       <h2>One founder today. Four seats next.</h2>
       <div class="founder">
         <span class="founder__name">Uynghiem Ngo</span>
@@ -488,9 +557,9 @@
       </p>
     </section>
 
-    <!-- 9 · THE ASK -->
+    <!-- 10 · THE ASK -->
     <section class="slide slide--ask" id="contact">
-      <span class="kicker">08 — The ask</span>
+      <span class="kicker">09 — The ask</span>
       <h2>Raising $250K seed to build the sales-channel flywheel.</h2>
       <p class="prose">
         Three products in market, one post-revenue, a &euro;60M programme and a 2 GW pipeline
