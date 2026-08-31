@@ -471,12 +471,14 @@
     <!-- 8 · THE MACHINE -->
     <section class="slide">
       <span class="kicker">07 — How it scales</span>
-      <h2>A Telegram bot, agentic frontier models, and one human who owns the outcome.</h2>
+      <h2>A Telegram bot, an agentic Linux CLI system, and one human who owns the outcome.</h2>
       <p class="prose">
         Customers reach us where they already are &mdash; Telegram, not a support portal
-        nobody logs into. Behind it runs an <strong>agentic layer built on frontier models</strong>: it triages
-        every message, answers from the product's own data, drafts what it can't answer, and
-        pulls in the human the moment judgment is needed.
+        nobody logs into. Behind it runs an <strong>agentic Linux CLI system</strong>:
+        frontier models with real shell access, running as processes on our own
+        infrastructure &mdash; not a chatbot widget rented from a vendor. They triage every
+        message, answer from the product's own data, query the live system when they need to,
+        and pull in the human the moment judgment is needed.
       </p>
       <p class="prose">
         The same agents run the front of the funnel &mdash; campaign drafting, follow-ups,
@@ -496,7 +498,7 @@
         </div>
         <div class="model__col" style="border-color:#16A34A">
           <h3>Support agents</h3>
-          <p>Instant triage and first response in Telegram, grounded in the customer's own workspace data.</p>
+          <p>Instant triage and first response in Telegram, grounded in the customer's own workspace &mdash; agents query the live system, not a FAQ.</p>
         </div>
         <div class="model__col" style="border-color:#D97706">
           <h3>Human escalation</h3>
@@ -505,14 +507,14 @@
       </div>
 
       <figure class="figure">
-        <svg viewBox="0 0 900 200" role="img" aria-label="Flow: customer messages Telegram, agentic frontier models triage and answer, escalate to a human when judgment is needed, and every conversation feeds the overnight build">
+        <svg viewBox="0 0 900 200" role="img" aria-label="Flow: customer messages Telegram, an agentic Linux CLI system triages and answers, escalates to a human when judgment is needed, and every conversation feeds the overnight build">
           <rect class="dia-node" x="10" y="40" width="200" height="70" rx="10"/>
           <text class="dia-label" x="30" y="67">Customer</text>
           <text class="dia-name" x="30" y="92">Telegram</text>
 
           <rect class="dia-node" style="stroke:#1D4ED8;fill:#EFF4FF" x="270" y="40" width="220" height="70" rx="10"/>
           <text class="dia-label" style="fill:#1D4ED8" x="292" y="67">Agentic layer</text>
-          <text class="dia-name" x="292" y="92">Frontier-model agents</text>
+          <text class="dia-name" x="292" y="92">Agentic CLI system</text>
 
           <rect class="dia-node" style="stroke:#D97706;fill:#FFF7ED" x="550" y="40" width="200" height="70" rx="10"/>
           <text class="dia-label" style="fill:#B45309" x="572" y="67">Judgment</text>
